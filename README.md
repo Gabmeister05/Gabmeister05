@@ -22,6 +22,7 @@ I am currently actively seeking **Software Engineering / Data Internships for Su
 * 🧠 Preparing for my B.Sc. Computer Science core curriculum.
 * 📊 Building data retrieval and visualization pipelines using Python.
 * ⚙️ Deepening my understanding of low-level memory management and algorithms in C++.
+* 💻 Learning many more programming languages and expanding my knowledge on them like SQL, R, HTML, CSS, etc.
 
 ## 📫 How to Reach Me
 * **LinkedIn:** (https://www.linkedin.com/in/gabrielkazimierczak/)
